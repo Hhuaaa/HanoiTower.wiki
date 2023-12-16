@@ -37,3 +37,11 @@ Game End
 Compilation Report
 	
 Video Demo
+
+## 5. Citations
+
+VGA Resources
+
+Hanoi Tower Resources
+
+## 6. Conclusion
