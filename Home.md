@@ -1,8 +1,8 @@
-Welcome to the HanoiTower wiki!
+Welcome to the HanoiTower Wiki!
 
 # Catalogs
 
-## 1. Demand analysis
+## 1. Demand Analysis
 
 Development Background
 
@@ -24,7 +24,7 @@ VGA Display Control
 
 Overall Design
 
-Detailed design
+Detailed Design
 
 ## 4. Results Showcase
 
